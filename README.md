@@ -60,5 +60,5 @@ Do bộ giải mã mặc định có thể gặp khó khăn trong việc trích 
 
 ---
 
-**Author:** [Tên của bạn]  
+**Author:** Nguyễn Tiến Trung
 **Category:** Cybersecurity / SOC / SIEM
